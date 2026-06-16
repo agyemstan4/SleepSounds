@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1054066738740",
+    "project_id": "sleepsou-4dc19",
+    "storage_bucket": "sleepsou-4dc19.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1054066738740:android:82282b9044597207c1ec61",
+        "android_client_info": {
+          "package_name": "com.example.sleepsounds"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkzJ5R2M2h2KFYbviXwkpkmkFTI5s4e-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
